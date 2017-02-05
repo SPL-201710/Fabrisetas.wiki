@@ -15,6 +15,7 @@ Durante el desarrollo del proyecto estaré muy relacionado con el front de la ap
 ***
 
 # Mauricio Montaño
+##Líder del desarrollo de activos
 
 Ingeniero de Sistemas y Computación de la Pontificia Universidad Javeriana Cali(2008) con experiencia en el desarrollo de aplicaciones web con tecnologías Java EE y PHP. Muy interesado en conocer nuevas tecnologías y temas relacionados con la ingeniería de software.
 
