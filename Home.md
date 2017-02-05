@@ -1,8 +1,10 @@
-##*Nombre del grupo:*
+*Nombre del grupo:*
 #**AU 207**
-***
+*Proyecto:*
+#**Fabrisetas**
 
-##Proyecto:
-#Fabrisetas
-
-[GitHub](https://github.com/) 
+*Integrantes:*
+* Alfonso Ardila
+* Belman Santos
+* Julián Borray
+* Mauricio Montaño
