@@ -3,7 +3,7 @@
 ##*Proyecto:*
 #**Fabrisetas**
 
-##*Integrantes:*             *[[más info...|Integrantes#mauricio-monta%C3%B1o]]*
+##*Integrantes:*             *[[más info...|Integrantes]]*
 * **[[Alfonso Ardila|Integrantes#alfonso-ardila]]**
 * **[[Belman Santos|Integrantes#belman-santos]]**
 * **[[Julián Borray|Integrantes#juli%C3%A1n-borray]]**
