@@ -3,7 +3,7 @@
 *Proyecto:*
 #**Fabrisetas**
 
-*Integrantes:*
+Integrantes:             *[[más info...|Integrantes]]*
 * Alfonso Ardila
 * Belman Santos
 * Julián Borray
