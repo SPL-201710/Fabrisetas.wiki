@@ -4,7 +4,7 @@
 #**Fabrisetas**
 
 Integrantes:             *[[más info...|Integrantes]]*
-* Alfonso Ardila
-* Belman Santos
-* Julián Borray
-* Mauricio Montaño
+* **Alfonso Ardila**
+* **Belman Santos**
+* **Julián Borray**
+* **Mauricio Montaño**
