@@ -1,21 +1,23 @@
 # Alfonso Ardila
+### Líder del grupo  
 Ingeniero Electrónico(U. Santo Tomás - 2007) e Ingeniero de Sistemas (UNAD - 2015).
 He trabajado desde 2007 en la empresa LSI Ingeniería Electrónica en donde he desarrollado diferentes firmware
 para los dispositivos electrónicos creados en la empresa, aplicaciones en VB y C# .Net, servicios de Windows, modificaciones a paginas web en Asp.Net, aplicaciones para dispositivos Android, creación y gestión de BD principalmente en Microsoft SQL, entre otras cosas. Tengo un gran interés por los desarrollos que incluyan integración con dispositivos electrónicos.
 ***
 # Belman Santos
+### Líder de la arquitectura  
  Ingeniero de Sistemas de la Universidad Industrial de Santander, mi gusto y experiencia están relacionados con la ingeniería de software, he participado en las diferentes etapas del ciclo de vida de una aplicación (análisis, diseño, construcción, pruebas y mantenimiento), me gusta y tengo experiencias en el uso de herramientas tecnológicas para implementar backend y frontend.
 ***
 
 # Julián Borray
-
+### Líder del desarrollo de productos  
 Soy ingeniero de Sistemas (U. Los libertadores 2015), llevo tres años trabajando como desarrollador, durante este tiempo he trabajado en distintos lenguajes como Java, Javascript y PHP bajo la metodología SCRUM. Actualmente desarrollo frontend y aplicaciones móviles híbridas principalmente con Javascript.
 Durante el desarrollo del proyecto estaré muy relacionado con el front de la aplicación y seré el lider de desarrollo de productos quien va pocurar optimizar al máximo la reutilización de los artefactos del equipo.
 
 ***
 
 # Mauricio Montaño
-###Líder del desarrollo de activos
+###Líder del desarrollo de activos  
 Ingeniero de Sistemas y Computación de la Pontificia Universidad Javeriana Cali(2008) con experiencia en el desarrollo de aplicaciones web con tecnologías Java EE y PHP. Muy interesado en conocer nuevas tecnologías y temas relacionados con la ingeniería de software.
 
 ***
