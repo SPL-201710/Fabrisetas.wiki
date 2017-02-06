@@ -6,7 +6,7 @@
 ##*Integrantes:*             *[[más info...|Integrantes]]*
 * **[[Alfonso Ardila|Integrantes#alfonso-ardila]]**
 * **[[Belman Santos|Integrantes#belman-santos]]**
-* **[[Julián Borray|Integrantes#juli%C3%A1n-borray]]**
+* ![](https://avatars2.githubusercontent.com/u/9536273?v=3&s=30) **[[Julián Borray|Integrantes#juli%C3%A1n-borray]]**
 * **[[Mauricio Montaño|Integrantes#mauricio-monta%C3%B1o]]**
 
 ***
