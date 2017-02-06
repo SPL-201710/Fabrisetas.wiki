@@ -10,14 +10,14 @@ para los dispositivos electrónicos creados en la empresa, aplicaciones en VB y 
  Ingeniero de Sistemas de la Universidad Industrial de Santander, mi gusto y experiencia están relacionados con la ingeniería de software, he participado en las diferentes etapas del ciclo de vida de una aplicación (análisis, diseño, construcción, pruebas y mantenimiento), me gusta y tengo experiencias en el uso de herramientas tecnológicas para implementar backend y frontend.
 ***
 
-# Julián Borray
+# ![](https://avatars2.githubusercontent.com/u/9536273?v=3&s=100) Julián Borray
 ### Líder del desarrollo de productos  
 Soy ingeniero de Sistemas (U. Los libertadores 2015), llevo tres años trabajando como desarrollador, durante este tiempo he trabajado en distintos lenguajes como Java, Javascript y PHP bajo la metodología SCRUM. Actualmente desarrollo frontend y aplicaciones móviles híbridas principalmente con Javascript.
 Durante el desarrollo del proyecto estaré muy relacionado con el front de la aplicación y seré el lider de desarrollo de productos quien va pocurar optimizar al máximo la reutilización de los artefactos del equipo.
 
 ***
 
-# Mauricio Montaño
+# ![](https://avatars1.githubusercontent.com/u/25470612?v=3&s=100) Mauricio Montaño
 ###Líder del desarrollo de activos  
 Ingeniero de Sistemas y Computación de la Pontificia Universidad Javeriana Cali(2008) con experiencia en el desarrollo de aplicaciones web con tecnologías Java EE y PHP. Muy interesado en conocer nuevas tecnologías y temas relacionados con la ingeniería de software.
 
