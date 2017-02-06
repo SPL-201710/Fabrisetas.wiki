@@ -4,7 +4,7 @@ He trabajado desde 2007 en la empresa LSI Ingeniería Electrónica en donde he d
 para los dispositivos electrónicos creados en la empresa, aplicaciones en VB y C# .Net, servicios de Windows, modificaciones a paginas web en Asp.Net, aplicaciones para dispositivos Android, creación y gestión de BD principalmente en Microsoft SQL, entre otras cosas. Tengo un gran interés por los desarrollos que incluyan integración con dispositivos electrónicos.
 ***
 # Belman Santos
-
+ Ingeniero de Sistemas de la Universidad Industrial de Santander, mi gusto y experiencia están relacionados con la ingeniería de software, he participado en las diferentes etapas del ciclo de vida de una aplicación (análisis, diseño, construcción, pruebas y mantenimiento), me gusta y tengo experiencias en el uso de herramientas tecnológicas para implementar backend y frontend.
 ***
 
 # Julián Borray
