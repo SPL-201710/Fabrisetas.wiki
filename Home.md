@@ -4,10 +4,10 @@
 #**Fabrisetas**
 
 ##*Integrantes:*             *[[más info...|Integrantes]]*
-* ![](https://avatars3.githubusercontent.com/u/25463927?v=3&u=7b6427031eef25857f6fc1f8131f378b063eb8cc&s=30) **[[Alfonso Ardila|Integrantes#alfonso-ardila]]**
-* ![](https://avatars1.githubusercontent.com/u/14123668?v=3&s=30) **[[Belman Santos|Integrantes#belman-santos]]**
-* ![](https://avatars2.githubusercontent.com/u/9536273?v=3&s=30) **[[Julián Borray|Integrantes#juli%C3%A1n-borray]]**
-* ![](https://avatars1.githubusercontent.com/u/25470612?v=3&s=30) **[[Mauricio Montaño|Integrantes#mauricio-monta%C3%B1o]]**
+* ![](https://avatars3.githubusercontent.com/u/25463927?v=3&u=7b6427031eef25857f6fc1f8131f378b063eb8cc&s=30) **[[Alfonso Ardila|Integrantes#-alfonso-ardila]]**
+* ![](https://avatars1.githubusercontent.com/u/14123668?v=3&s=30) **[[Belman Santos|Integrantes#-belman-santos]]**
+* ![](https://avatars2.githubusercontent.com/u/9536273?v=3&s=30) **[[Julián Borray|Integrantes#-juli%C3%A1n-borray]]**
+* ![](https://avatars1.githubusercontent.com/u/25470612?v=3&s=30) **[[Mauricio Montaño|Integrantes#-mauricio-monta%C3%B1o]]**
 
 ***
 ##*Metodología:*
