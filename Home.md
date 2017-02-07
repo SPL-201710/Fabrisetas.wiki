@@ -10,6 +10,13 @@
 * ![](https://avatars1.githubusercontent.com/u/25470612?v=3&s=30) **[[Mauricio Montaño|Integrantes#-mauricio-monta%C3%B1o]]**
 
 ***
+##*Familia de Productos:* *[[más info...|familia-de-productos]]*
+Actualmente esta compuesta por tres productos:
+* Tienda Básica
+* Tienda Pro
+* Tienda Premium
+
+***
 ##*Metodología:*
 La metodología por la que optamos para el desarrollo del proyecto es:
 **SCRUM**
