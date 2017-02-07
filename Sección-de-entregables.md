@@ -9,4 +9,4 @@
 ***
 ### Diagrama de clases
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/DiagramaDeClases.jpg)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/DiagramaDeClasesV1.jpg)
