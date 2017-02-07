@@ -3,7 +3,12 @@
 
 Ingeniero Electrónico(U. Santo Tomás - 2007) e Ingeniero de Sistemas (UNAD - 2015).
 He trabajado desde 2007 en la empresa LSI Ingeniería Electrónica en donde he desarrollado diferentes firmware
-para los dispositivos electrónicos creados en la empresa, aplicaciones en VB y C# .Net, servicios de Windows, modificaciones a paginas web en Asp.Net, aplicaciones para dispositivos Android, creación y gestión de BD principalmente en Microsoft SQL, entre otras cosas. Tengo un gran interés por los desarrollos que incluyan integración con dispositivos electrónicos.
+para los dispositivos electrónicos creados en la empresa, aplicaciones en VB y C# .Net, servicios de Windows, modificaciones a paginas web en Asp.Net, aplicaciones para dispositivos Android, creación y gestión de BD principalmente en Microsoft SQL, entre otras cosas. Tengo un gran interés por los desarrollos que incluyan integración con dispositivos electrónicos.  
+Algunas de mis responsabilidades como líder del grupo:
+* Construir y mantener un equipo efectivo (eficiente y feliz) 
+* Dar soporte y guía en las tareas de planeación y seguimiento del proyecto.
+* Liderar la definición del alcance de la línea.  
+
 ***
 # ![](https://avatars1.githubusercontent.com/u/14123668?v=3&s=100) Belman Santos
 ### Líder de la arquitectura  
