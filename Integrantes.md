@@ -14,6 +14,11 @@ Algunas de mis responsabilidades como líder del grupo:
 # ![](https://avatars1.githubusercontent.com/u/14123668?v=3&s=100) Belman Santos
 ### Líder de la arquitectura  
  Ingeniero de Sistemas de la Universidad Industrial de Santander, mi gusto y experiencia están relacionados con la ingeniería de software, he participado en las diferentes etapas del ciclo de vida de una aplicación (análisis, diseño, construcción, pruebas y mantenimiento), me gusta y tengo experiencias en el uso de herramientas tecnológicas para implementar backend y frontend.
+
+Entre mis responsabilidades tengo:
+* Liderar y guiar el grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto. 
+* Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura.
+
 ***
 
 # ![](https://avatars2.githubusercontent.com/u/9536273?v=3&s=100) Julián Borray
