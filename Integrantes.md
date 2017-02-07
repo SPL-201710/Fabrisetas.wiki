@@ -4,6 +4,7 @@
 Ingeniero Electrónico(U. Santo Tomás - 2007) e Ingeniero de Sistemas (UNAD - 2015).
 He trabajado desde 2007 en la empresa LSI Ingeniería Electrónica en donde he desarrollado diferentes firmware
 para los dispositivos electrónicos creados en la empresa, aplicaciones en VB y C# .Net, servicios de Windows, modificaciones a paginas web en Asp.Net, aplicaciones para dispositivos Android, creación y gestión de BD principalmente en Microsoft SQL, entre otras cosas. Tengo un gran interés por los desarrollos que incluyan integración con dispositivos electrónicos.  
+
 Algunas de mis responsabilidades como líder del grupo:
 * Construir y mantener un equipo efectivo (eficiente y feliz) 
 * Dar soporte y guía en las tareas de planeación y seguimiento del proyecto.
@@ -17,7 +18,8 @@ Algunas de mis responsabilidades como líder del grupo:
 
 # ![](https://avatars2.githubusercontent.com/u/9536273?v=3&s=100) Julián Borray
 ### Líder del desarrollo de productos  
-Soy ingeniero de Sistemas (U. Los libertadores 2015), llevo tres años trabajando como desarrollador, durante este tiempo he trabajado en distintos lenguajes como Java, Javascript y PHP bajo la metodología SCRUM. Actualmente desarrollo frontend y aplicaciones móviles híbridas principalmente con Javascript.
+Soy ingeniero de Sistemas (U. Los libertadores 2015), llevo tres años trabajando como desarrollador, durante este tiempo he trabajado en distintos lenguajes como Java, Javascript y PHP bajo la metodología SCRUM. Actualmente desarrollo frontend y aplicaciones móviles híbridas principalmente con Javascript.  
+
 Durante el desarrollo del proyecto estaré muy relacionado con el front de la aplicación y seré el lider de desarrollo de productos quien va pocurar optimizar al máximo la reutilización de los artefactos del equipo.
 
 ***
