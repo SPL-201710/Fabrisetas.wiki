@@ -13,4 +13,4 @@
 ***
 ### Diagrama de clases V2
 
-![](http://es.zimagez.com/miniature/fabrisetas-diagrama-clases.png)
+![](http://i64.tinypic.com/33uewih.png)
