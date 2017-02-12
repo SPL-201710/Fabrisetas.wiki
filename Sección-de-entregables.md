@@ -10,3 +10,7 @@
 ### Diagrama de clases
 
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/DiagramaDeClasesV1.jpg)
+***
+### Diagrama de clases V2
+
+![](http://es.zimagez.com/miniature/fabrisetas-diagrama-clases.png)
