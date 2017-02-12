@@ -1,0 +1,1 @@
+![](http://es.zimagez.com/miniature/fabrisetas-diagrama-clases.png)
