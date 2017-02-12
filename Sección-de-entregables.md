@@ -13,4 +13,4 @@
 ***
 ### Diagrama de clases V2
 
-![](http://img.fenixzone.net/i/9POqJvl.png)
+![](http://img.fenixzone.net/i/dzD1ag6.png)
