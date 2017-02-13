@@ -11,7 +11,13 @@
 
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/DiagramaDeClasesV1.jpg)
 ***
-### Diagrama de clases V2
+### Diagrama de Clases V2
 
 ![](http://img.fenixzone.net/i/wDzRE2n.png)
+***
+### Diagrama de Componentes
+
+![](http://img.fenixzone.net/i/yJqsx7z.png)
+
+
 
