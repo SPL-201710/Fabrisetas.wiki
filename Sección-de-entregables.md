@@ -24,3 +24,10 @@
 
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Contratos.png)
 
+### Diagrama de Despliegue
+
+
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/despliegue.png)
+
+
+
