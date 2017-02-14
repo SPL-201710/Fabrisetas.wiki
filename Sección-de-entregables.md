@@ -13,7 +13,7 @@
 ***
 ### Diagrama de Clases V2
 
-![](http://img.fenixzone.net/i/LMHuf7y.png)
+![](http://img.fenixzone.net/i/7hEHKMt.png)
 ***
 ### Diagrama de Componentes
 
