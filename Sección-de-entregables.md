@@ -17,7 +17,7 @@
 ***
 ### Diagrama de Componentes
 
-![](http://img.fenixzone.net/i/vWZ3SaQ.png)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Components%20Diagram.png)
 
 
 
