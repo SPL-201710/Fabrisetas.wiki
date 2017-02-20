@@ -9,11 +9,8 @@
 ***
 ### Diagrama de clases
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/DiagramaDeClasesV1.jpg)
-***
-### Diagrama de Clases V2
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Diagrama%20de%20Calses%20Entrega%201.png)
 
-![](http://img.fenixzone.net/i/7hEHKMt.png)
 ***
 ### Diagrama de Componentes
 
