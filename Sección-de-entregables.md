@@ -1,5 +1,30 @@
-#Diagramas de casos de uso y de clases 
+#Entrega 1
 
+***
+
+***
+### Propuesta de valor
+
+Generación Automática de Camisetas 
+ 
+La idea de este componente es que el comprador pueda generar una camiseta de forma automática basados en unos pocos filtros (Solo si el usuario desea que se apliquen) como: 
+* Cantidad de estampas. 
+* Ranking de las estampas. 
+* Precio máximo. 
+* Artista favorito. 
+
+Una vez fijados esos filtros el comprador da clic en “Generar automáticamente”. 
+El sistema basado en los filtros generara una camiseta con valores aleatorios para: 
+* Estampa(s). 
+* Ubicación de la estampa(s). 
+* Tamaño de la estampa(s). 
+* Tono. 
+* Material de la camiseta. 
+
+Ya habiendo generado la camisa el usuario podrá comprar la camiseta tal cual y como la ha generó el sistema o si desea puede tomarla como base para genera su diseño. 
+Es de aclarar que la talla de la camiseta siempre será seleccionada por el usuario. 
+
+***
 ### Diagrama de casos de uso
 
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Casos%20de%20Uso%20V2.png)
