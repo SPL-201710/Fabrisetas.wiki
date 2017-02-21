@@ -36,13 +36,9 @@ Es de aclarar que la talla de la camiseta siempre será seleccionada por el usua
 ***
 ### Diagrama de Componentes
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Components%20Diagram.png)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Diagrama%20de%20componentes.png)
 
-### Contratos de los Componentes
-
-
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Contratos.png)
-
+***
 ### Diagrama de Despliegue
 
 
