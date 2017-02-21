@@ -25,7 +25,7 @@ Es de aclarar que la talla de la camiseta siempre será seleccionada por el usua
 ***
 ### Diagrama de casos de uso
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Casos%20de%20Uso%20V2.png)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Casos%20de%20Uso.png)
 
 
 ***
