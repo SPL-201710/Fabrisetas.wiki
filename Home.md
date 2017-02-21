@@ -22,4 +22,4 @@ La metodología por la que optamos para el desarrollo del proyecto es:
 **SCRUM**
 
 ***
-##*Entregables:* *[[más info...|Secci%C3%B3n-de-entregables]]*
+##*Entregables:* *[[más info...|Sección-de-entregables]]*
