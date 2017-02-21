@@ -2,9 +2,8 @@
 
 ### Diagrama de casos de uso
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/CU%20Front-End%20Compras.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/CU%20Front-End%20Artista.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/CU%20Back-End%20Administracion.PNG)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Casos%20de%20Uso%20V2.png)
+
 
 ***
 ### Diagrama de clases
