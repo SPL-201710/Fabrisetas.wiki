@@ -1,8 +1,6 @@
 #Entrega 1
 
 ***
-
-***
 ### Propuesta de valor
 
 Generación Automática de Camisetas 
