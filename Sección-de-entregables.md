@@ -60,9 +60,11 @@ Es de aclarar que la talla de la camiseta siempre será seleccionada por el usua
 ### Análisis de Variabilidad
 
 **Tamaño de la familia de productos**
+
 tm = 2^7 = 128
 
 **Factor de variabilidad**
+
 fv = 128/2^35 = 0,0000000037
 
 
