@@ -44,9 +44,16 @@ Es de aclarar que la talla de la camiseta siempre será seleccionada por el usua
 
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Diagrama%20de%20despliegue.png)
 
-
+***
 ### Matriz de subsistemas
 
 
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/subsistemas3.PNG)
 ![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/subsistemas4.PNG)
+
+***
+### Diagrama de Variabilidad
+
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Diagrama%20de%20Variabilidad.png)
+
+
