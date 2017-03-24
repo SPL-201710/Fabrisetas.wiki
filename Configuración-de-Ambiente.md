@@ -14,14 +14,14 @@ Una vez instaladas y configuradas las tecnologías mencionadas, se puede opciona
 
 1. Clonar repositorio de fuentes
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/clonar1.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/clonar2.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/clonar3.PNG)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/clonar1.PNG)<br/>    
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/clonar2.PNG)<br/>   
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/clonar3.PNG)<br/>       
 
 2. Importar como proyecto maven
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/importar1.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/importar2.PNG)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/importar1.PNG)<br/>   
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/importar2.PNG)<br/>   
 
 3. Limpiar y construir aplicación con maven
 
@@ -29,6 +29,6 @@ Una vez instaladas y configuradas las tecnologías mencionadas, se puede opciona
 
 4. Ejecución sobre Tomcat
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/run1.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/run2.PNG)
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/test.PNG)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/run1.PNG)<br/>   
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/run2.PNG)<br/>   
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/test.PNG)<br/>   
