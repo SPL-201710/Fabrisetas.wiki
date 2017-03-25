@@ -10,7 +10,8 @@
 * Eclipse Luna
 
 ## Configuración: Ambiente Windows, eclipse luna
-Una vez instaladas y configuradas las tecnologías mencionadas, se puede opcionalmente, configurar las fuentes directamente en eclipse.
+Una vez instaladas y configuradas las tecnologías mencionadas, se puede opcionalmente, configurar las fuentes directamente en eclipse.<br/>
+Antes de iniciar, ejecutar el siguiente script para la db [[https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Ambiente/fabricetas.rar]]
 
 1. Clonar repositorio de fuentes
 
