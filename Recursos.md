@@ -12,3 +12,26 @@ http://52.88.20.109:8080/fabricetas/tema                Lista todos los temas de
 http://52.88.20.109:8080/fabricetas/tema/1              Detalle del tema con id=1<br/>
 http://52.88.20.109:8080/fabricetas/texto                Lista todos los textos del sistema<br/>
 http://52.88.20.109:8080/fabricetas/texto/1              Detalle del texto con id=1<br/>
+
+⁠⁠⁠http://52.88.20.109:8080/estampa POST crear estampa 
+Json
+{
+  "userId":"2131",
+  "temaId":"2",
+  "nombre":"Estampa 1",
+  "descripcion":"Descripcion Estampa 1",
+  "urlEstampa":"https://jollyjoker.co/tshirtecommerce/uploaded/cliparts/514/print/dg-designer-5c6287be147892351658358183410311937.svg",
+  "precio":"2000"
+}
+
+⁠⁠⁠http://52.88.20.109:8080/estampa/id PUT Actualizar estampa
+Json
+{
+  "estampaId":123,
+  "nombre":"Estampa 1",
+  "descripcion":"Descripcion Estampa 1",
+  "urlEstampa":"https://jollyjoker.co/tshirtecommerce/uploaded/cliparts/514/print/dg-designer-5c6287be147892351658358183410311937.svg",
+  "temaId":"2",
+  "rating":"",
+  "precio":"2000"
+}
