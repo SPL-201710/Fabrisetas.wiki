@@ -31,7 +31,7 @@ Es de aclarar que la talla de la camiseta siempre será seleccionada por el usua
 ***
 ### Diagrama de clases
 
-![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Diagrama%20de%20Calses%20Entrega%201.png)
+![](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Diagrama%20de%20Clases%20Entrega%202.png)
 
 ***
 ### Diagrama de Componentes
