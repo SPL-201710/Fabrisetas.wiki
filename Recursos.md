@@ -73,4 +73,7 @@ http://52.88.20.109:8080/fabricetas/user (POST) Crea un usuario<br/>
   "firstName": "Andre",<br/>
   "lastName": "Sanchez",<br/>
   "email": "andres@hotmail.com"<br/>
-}<br/>
+}<br/><br/>
+http://52.88.20.109:8080/fabricetas/add-camiseta-1 (GET) Obtiene las imágenes de la camiseta cuyo camisetaId=1<br/>
+http://52.88.20.109:8080/fabricetas/add-estampa-1 (GET) Obtiene las imágenes de la estampa cuyo estampaId=1<br/>
+http://52.88.20.109:8080/fabricetas/add-tema-1 (GET) Obtiene las imágenes de la tema cuyo temaId=1<br/>
