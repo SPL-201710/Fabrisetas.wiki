@@ -48,4 +48,29 @@ http://52.88.20.109:8080/fabricetas/add-document-8 <br/><br/>
 http://52.88.20.109:8080/fabricetas/download-document-{userId}-{docId} (GET) Descargar una imagen de un usuario <br/>
 http://52.88.20.109:8080/fabricetas/download-document-8-17<br/><br/>
 http://52.88.20.109:8080/fabricetas/delete-document-{userId}-{docId} (GET) Borrar una imagen de un usuario <br/>
-http://52.88.20.109:8080/fabricetas/delete-document-8-17
+http://52.88.20.109:8080/fabricetas/delete-document-8-17<br/><br/>
+http://52.88.20.109:8080/fabricetas/user/1 (PUT) Actualiza un usuario<br/>
+{<br/>
+  "userId": 1,<br/>
+  "name": "Mariana",<br/>
+  "identificationType": "CC",<br/>
+  "identificationNumber": "17985632",<br/>
+  "tipo": "Cliente",<br/>
+  "ssoId": null,<br/>
+  "firstName": null,<br/>
+  "lastName": null,<br/>
+  "email": null<br/>
+}<br/><br/>
+
+http://52.88.20.109:8080/fabricetas/user (POST) Crea un usuario<br/>
+{<br/>
+  "userId": null,<br/>
+  "name": "Andres",<br/>
+  "identificationType": "CC",<br/>
+  "identificationNumber": "171321632",<br/>
+  "tipo": "Cliente",<br/>
+  "ssoId": null,<br/>
+  "firstName": "Andre",<br/>
+  "lastName": "Sanchez",<br/>
+  "email": "andres@hotmail.com"<br/>
+}<br/>
