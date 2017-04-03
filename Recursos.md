@@ -13,29 +13,6 @@ http://52.88.20.109:8080/fabricetas/tema/1              Detalle del tema con id=
 http://52.88.20.109:8080/fabricetas/texto                Lista todos los textos del sistema<br/>
 http://52.88.20.109:8080/fabricetas/texto/1              Detalle del texto con id=1<br/>
 
-⁠⁠⁠http://52.88.20.109:8080/estampa POST crear estampa <br/>
-Json<br/>
-{<br/>
-  "userId":"2131",<br/>
-  "temaId":"2",<br/>
-  "nombre":"Estampa 1",<br/>
-  "descripcion":"Descripcion Estampa 1",<br/>
-  "urlEstampa":"https://jollyjoker.co/tshirtecommerce/uploaded/cliparts/514/print/dg-designer-5c6287be147892351658358183410311937.svg",<br/>
-  "precio":"2000"<br/>
-}<br/>
-
-⁠⁠⁠http://52.88.20.109:8080/estampa/id PUT Actualizar estampa<br/>
-Json<br/>
-{<br/>
-  "estampaId":123,<br/>
-  "nombre":"Estampa 1",<br/>
-  "descripcion":"Descripcion Estampa 1",<br/>
-  "urlEstampa":"https://jollyjoker.co/tshirtecommerce/uploaded/cliparts/514/print/dg-designer-5c6287be147892351658358183410311937.svg",<br/>
-  "temaId":"2",<br/>
-  "rating":"",<br/>
-  "precio":"2000"<br/>
-}<br/><br/>
-
 http://52.88.20.109:8080/fabricetas/add-document-{userId} (POST) Subir imagen <br/>
 http://52.88.20.109:8080/fabricetas/add-document-8 <br/><br/>
 BODY <br/>
