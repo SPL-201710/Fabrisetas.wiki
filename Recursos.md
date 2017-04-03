@@ -34,4 +34,18 @@ Json<br/>
   "temaId":"2",<br/>
   "rating":"",<br/>
   "precio":"2000"<br/>
-}<br/>
+}<br/><br/>
+
+http://52.88.20.109:8080/fabricetas/add-document-{userId} (POST) Subir imagen <br/>
+http://52.88.20.109:8080/fabricetas/add-document-8 <br/><br/>
+BODY <br/>
+{ <br/>
+file: 'image', (enctype="multipart/form-data") <br/>
+description: 'text' <br/>
+} <br/> <br/>
+http://52.88.20.109:8080/fabricetas/add-document-{userId} (GET) listar todas las imágenes de un usuario <br/>
+http://52.88.20.109:8080/fabricetas/add-document-8 <br/><br/>
+http://52.88.20.109:8080/fabricetas/download-document-{userId}-{docId} (GET) Descargar una imagen de un usuario <br/>
+http://52.88.20.109:8080/fabricetas/download-document-8-17<br/><br/>
+http://52.88.20.109:8080/fabricetas/delete-document-{userId}-{docId} (GET) Borrar una imagen de un usuario <br/>
+http://52.88.20.109:8080/fabricetas/delete-document-8-17
