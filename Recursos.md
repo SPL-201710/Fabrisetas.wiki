@@ -115,7 +115,7 @@ http://52.88.20.109:8080/fabricetas/reporte_artista_tema/3_1<br/>
 
 Obtener todas las Estampas vendidas<br/>
 http://52.88.20.109:8080/fabricetas/reporte_estampas   (GET)<br/>
-http://52:8080/reporte_estampas<br/>
+http://52.88.20.109:8080/fabricetas/reporte_estampas<br/>
 [<br/>
   {<br/>
     "nombre": "Estampa 1",<br/>
