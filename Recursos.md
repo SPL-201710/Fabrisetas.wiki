@@ -55,50 +55,153 @@ http://52.88.20.109:8080/fabricetas/add-camiseta-1 (GET) Obtiene las imágenes d
 http://52.88.20.109:8080/fabricetas/add-estampa-1 (GET) Obtiene las imágenes de la estampa cuyo estampaId=1<br/>
 http://52.88.20.109:8080/fabricetas/add-tema-1 (GET) Obtiene las imágenes de la tema cuyo temaId=1<br/><br/>
 
+## Servicios de Reportes
 
-Estampas vendidas por rango de fecha por artista: <br/>
-http://52.88.20.109:8080/fabricetas/reporte-artista-fecha-{artistaId}-{fechaInicial}-{fechaFinal}<br/>
-Fecha inicial/final en formato "2017-03-01"<br/>
+***
+
+Obtener todas las Estampas vendidas por un artista en un rango de fechas<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/{artistaId}_{fechaInicial}_{fechaFinal}   (GET)<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/3_2017-01-02_2017-01-05 (debe ser formato yyyy-mm-dd)<br/>
 [<br/>
   {<br/>
-    "nombre":"Devil may Cry",<br/>
-    "tema":"Videojuegos",<br/>
-    "valor":20000,<br/>
-    "cantidad":4,<br/>
-    "total":80000<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "2",<br/>
+    "total": "4000"<br/>
   },<br/>
   {<br/>
-    "nombre":"Devil may Cry",<br/>
-    "tema":"Videojuegos",<br/>
-    "valor":20000,<br/>
-    "cantidad":4,<br/>
-    "total":80000<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "2",<br/>
+    "total": "4000"<br/>
+  }<br/>
+]<br/><br/>
+
+Obtener todas las Estampas vendidas por un tema de artista<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_artista_tema/{artistaId}_{temaId}   (GET)<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_artista_tema/3_1<br/>
+[<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "4",<br/>
+    "total": "8000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "4",<br/>
+    "total": "8000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "4",<br/>
+    "total": "8000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "4",<br/>
+    "total": "8000"<br/>
+  }<br/>
+]<br/>
+
+Obtener todas las Estampas vendidas<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_estampas   (GET)<br/>
+http://52:8080/reporte_estampas<br/>
+[<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "6",<br/>
+    "total": "12000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "6",<br/>
+    "total": "12000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "6",<br/>
+    "total": "12000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 1",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "6",<br/>
+    "total": "12000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 2",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "6",<br/>
+    "total": "12000"<br/>
+  },<br/>
+  {<br/>
+    "nombre": "Estampa 2",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "6",<br/>
+    "total": "12000"<br/>
+  }
+]<br/><br/>
+
+Obtener todas las Estampas vendidas por un artista<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_estampas_{artistaId}   (GET)<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_estampas_5<br/>
+[<br/>
+  {<br/>
+    "artista": "Jose",<br/>
+    "nombre": "Estampa 2",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "2",<br/>
+    "total": "4000"<br/>
+  },<br/>
+  {<br/>
+    "artista": "Jose",<br/>
+    "nombre": "Estampa 2",<br/>
+    "tema": "Religion",<br/>
+    "valor": "2000",<br/>
+    "cantidad": "2",<br/>
+    "total": "4000"<br/>
   }<br/>
 ]<br/><br/>
 
 
-Estampas vendidas por tema de artista: <br/>
-http://52.88.20.109:8080/fabricetas/reporte-artista-tema-{artistaId}-{temaId}<br/>
+Obtener todas las camisetas vendidas<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_camisetas   (GET)<br/>
+http://http://52.88.20.109:8080/fabricetas/reporte_camisetas<br/>
 [<br/>
   {<br/>
-    "nombre":"Devil may Cry",<br/>
-    "tema":"Videojuegos",<br/>
-    "valor":20000,<br/>
-    "cantidad":4,<br/>
-    "total":80000<br/>
+    "nombre": "Ligera",<br/>
+    "color": "Azul",<br/>
+    "talla": "L",<br/>
+    "valor": "50000",<br/>
+    "cantidad": "2",<br/>
+    "total": "100000"<br/>
   },<br/>
   {<br/>
-    "nombre":"League of Legends",<br/>
-    "tema":"Videojuegos",<br/>
-    "valor":22000,<br/>
-    "cantidad":1,<br/>
-    "total":22000<br/>
+    "nombre": "Ligera",<br/>
+    "color": "Azul",<br/>
+    "talla": "L",<br/>
+    "valor": "50000",<br/>
+    "cantidad": "2",<br/>
+    "total": "100000"<br/>
   }<br/>
-]<br/><br/>
-
-Estampas por artista / todas las estampas<br/>
-http://52.88.20.109:8080/fabricetas/reporte-artista-{artistaId} (Si es 0 trae todas las estampas)<br/><br/>
-
-
-Todas las camisetas vendidas<br/>
-http://52.88.20.109:8080/fabricetas/reporte-camisetas-ventas<br/>
+]<br/>
