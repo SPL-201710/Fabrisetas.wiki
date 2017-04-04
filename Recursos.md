@@ -60,8 +60,8 @@ http://52.88.20.109:8080/fabricetas/add-tema-1 (GET) Obtiene las imágenes de la
 ***
 
 Obtener todas las Estampas vendidas por un artista en un rango de fechas<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/{artistaId}_{fechaInicial}_{fechaFinal}   (GET)<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/3_2017-01-02_2017-01-05 (debe ser formato yyyy-mm-dd)<br/>
+http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/{artistaId}_{fechaInicial}_{fechaFinal}   (GET)<br/>
+http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/3_2017-01-02_2017-01-05 (debe ser formato yyyy-mm-dd)<br/>
 [<br/>
   {<br/>
     "nombre": "Estampa 1",<br/>
@@ -80,8 +80,8 @@ http://http://52.88.20.109:8080/fabricetas/reporte_artista_fecha/3_2017-01-02_20
 ]<br/><br/>
 
 Obtener todas las Estampas vendidas por un tema de artista<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_artista_tema/{artistaId}_{temaId}   (GET)<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_artista_tema/3_1<br/>
+http://52.88.20.109:8080/fabricetas/reporte_artista_tema/{artistaId}_{temaId}   (GET)<br/>
+http://52.88.20.109:8080/fabricetas/reporte_artista_tema/3_1<br/>
 [<br/>
   {<br/>
     "nombre": "Estampa 1",<br/>
@@ -114,7 +114,7 @@ http://http://52.88.20.109:8080/fabricetas/reporte_artista_tema/3_1<br/>
 ]<br/>
 
 Obtener todas las Estampas vendidas<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_estampas   (GET)<br/>
+http://52.88.20.109:8080/fabricetas/reporte_estampas   (GET)<br/>
 http://52:8080/reporte_estampas<br/>
 [<br/>
   {<br/>
@@ -162,8 +162,8 @@ http://52:8080/reporte_estampas<br/>
 ]<br/><br/>
 
 Obtener todas las Estampas vendidas por un artista<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_estampas_{artistaId}   (GET)<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_estampas_5<br/>
+http://52.88.20.109:8080/fabricetas/reporte_estampas_{artistaId}   (GET)<br/>
+http://52.88.20.109:8080/fabricetas/reporte_estampas_5<br/>
 [<br/>
   {<br/>
     "artista": "Jose",<br/>
@@ -185,8 +185,8 @@ http://http://52.88.20.109:8080/fabricetas/reporte_estampas_5<br/>
 
 
 Obtener todas las camisetas vendidas<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_camisetas   (GET)<br/>
-http://http://52.88.20.109:8080/fabricetas/reporte_camisetas<br/>
+http://52.88.20.109:8080/fabricetas/reporte_camisetas   (GET)<br/>
+http://52.88.20.109:8080/fabricetas/reporte_camisetas<br/>
 [<br/>
   {<br/>
     "nombre": "Ligera",<br/>
