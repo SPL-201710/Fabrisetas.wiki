@@ -57,7 +57,7 @@ http://52.88.20.109:8080/fabricetas/add-tema-1 (GET) Obtiene las imágenes de la
 
 
 Estampas vendidas por rango de fecha por artista: <br/>
-/reporte-artista-fecha-{artistaId}-{fechaInicial}-{fechaFinal}<br/>
+http://52.88.20.109:8080/fabricetas/reporte-artista-fecha-{artistaId}-{fechaInicial}-{fechaFinal}<br/>
 Fecha inicial/final en formato "2017-03-01"<br/>
 [<br/>
   {<br/>
@@ -78,7 +78,7 @@ Fecha inicial/final en formato "2017-03-01"<br/>
 
 
 Estampas vendidas por tema de artista: <br/>
-/reporte-artista-tema-{artistaId}-{temaId}<br/>
+http://52.88.20.109:8080/fabricetas/reporte-artista-tema-{artistaId}-{temaId}<br/>
 [<br/>
   {<br/>
     "nombre":"Devil may Cry",<br/>
@@ -97,8 +97,8 @@ Estampas vendidas por tema de artista: <br/>
 ]<br/><br/>
 
 Estampas por artista / todas las estampas<br/>
-/reporte-artista-{artistaId} (Si es 0 trae todas las estampas)<br/><br/>
+http://52.88.20.109:8080/fabricetas/reporte-artista-{artistaId} (Si es 0 trae todas las estampas)<br/><br/>
 
 
 Todas las camisetas vendidas<br/>
-/reporte-camisetas-ventas<br/>
+http://52.88.20.109:8080/fabricetas/reporte-camisetas-ventas<br/>
