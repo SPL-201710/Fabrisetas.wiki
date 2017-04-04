@@ -53,4 +53,52 @@ http://52.88.20.109:8080/fabricetas/user (POST) Crea un usuario<br/>
 }<br/><br/>
 http://52.88.20.109:8080/fabricetas/add-camiseta-1 (GET) Obtiene las imágenes de la camiseta cuyo camisetaId=1<br/>
 http://52.88.20.109:8080/fabricetas/add-estampa-1 (GET) Obtiene las imágenes de la estampa cuyo estampaId=1<br/>
-http://52.88.20.109:8080/fabricetas/add-tema-1 (GET) Obtiene las imágenes de la tema cuyo temaId=1<br/>
+http://52.88.20.109:8080/fabricetas/add-tema-1 (GET) Obtiene las imágenes de la tema cuyo temaId=1<br/><br/>
+
+
+Estampas vendidas por rango de fecha por artista: <br/>
+/reporte-artista-fecha-{artistaId}-{fechaInicial}-{fechaFinal}<br/>
+Fecha inicial/final en formato "2017-03-01"<br/>
+[<br/>
+  {<br/>
+    "nombre":"Devil may Cry",<br/>
+    "tema":"Videojuegos",<br/>
+    "valor":20000,<br/>
+    "cantidad":4,<br/>
+    "total":80000<br/>
+  },<br/>
+  {<br/>
+    "nombre":"Devil may Cry",<br/>
+    "tema":"Videojuegos",<br/>
+    "valor":20000,<br/>
+    "cantidad":4,<br/>
+    "total":80000<br/>
+  }<br/>
+]<br/><br/>
+
+
+Estampas vendidas por tema de artista: <br/>
+/reporte-artista-tema-{artistaId}-{temaId}<br/>
+[<br/>
+  {<br/>
+    "nombre":"Devil may Cry",<br/>
+    "tema":"Videojuegos",<br/>
+    "valor":20000,<br/>
+    "cantidad":4,<br/>
+    "total":80000<br/>
+  },<br/>
+  {<br/>
+    "nombre":"League of Legends",<br/>
+    "tema":"Videojuegos",<br/>
+    "valor":22000,<br/>
+    "cantidad":1,<br/>
+    "total":22000<br/>
+  }<br/>
+]<br/><br/>
+
+Estampas por artista / todas las estampas<br/>
+/reporte-artista-{artistaId} (Si es 0 trae todas las estampas)<br/><br/>
+
+
+Todas las camisetas vendidas<br/>
+/reporte-camisetas-ventas<br/>
