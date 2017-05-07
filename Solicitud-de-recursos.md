@@ -11,3 +11,6 @@ https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/jsonGetEstamp
 
 ## Servicio para creacion de la factura
 https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/jsonFactura.json
+
+## Ajuste de Servicio que trae usuario y sus estampas
+En este servicio es necesario agregar a las estampas el tema y el rating
