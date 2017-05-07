@@ -7,7 +7,7 @@ https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/jsonLogin.jso
 
 ## Servicio get para estampas del home
 https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/jsonGetEstampasHome.json
-## Servicio expuesto en<br/>
+<br/>Servicio expuesto en<br/>
 http://localhost:8080/fabricetas/stamp/home (Acceso local)
 
 
