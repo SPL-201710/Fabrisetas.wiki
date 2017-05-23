@@ -1,0 +1,1 @@
+[Conclusiones](https://github.com/SPL-201710/Fabrisetas/blob/ArchivosEntregrables/Retrospectiva%20estrella%20de%20mar%20-%20Final.pptx)
